@@ -1,0 +1,49 @@
+body {
+    font-family: sans-serif;
+}
+
+header {
+    background-color: #1A1EB2;
+}
+
+footer {
+    background-color: #080B74;
+}
+
+main {
+    background-color: #7375D8;
+}
+
+header img {
+    width: 140px;
+    height: 140px;
+    padding: 130px;
+}
+
+h1 {
+    text-align: center;
+}
+
+html {
+    color: white;
+}
+main p {
+    font-size: 50px;
+}
+
+main h1 {
+    font-size: 50px;
+}
+
+footer img {
+    width: 100px;
+    height: 100px;
+}
+footer p {
+    font-size:50px ;
+}
+
+footer a {
+    font-size: 50px;
+    color: #7375D8;
+}
